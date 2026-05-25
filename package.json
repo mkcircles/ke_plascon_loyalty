@@ -1,0 +1,36 @@
+{
+    "private": true,
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^5.0.0",
+        "autoprefixer": "^10.4.13",
+        "axios": "^1.1.2",
+        "laravel-vite-plugin": "^2.0.1",
+        "lodash": "^4.17.19",
+        "postcss": "^8.4.21",
+        "tailwindcss": "^3.2.4",
+        "vite": "^7.3.0"
+    },
+    "dependencies": {
+        "@primeuix/themes": "^2.0.2",
+        "@ring-ui-vue/icons-vue": "^0.0.1",
+        "@tailwindcss/forms": "^0.5.3",
+        "apexcharts": "^3.40.0",
+        "chart.js": "^3.9.1",
+        "flowbite": "^2.2.0",
+        "moment": "^2.29.4",
+        "pinia": "^2.0.30",
+        "primevue": "^4.5.4",
+        "vue": "^3.5.13",
+        "vue-chart-3": "^3.1.8",
+        "vue-google-charts": "^1.1.0",
+        "vue-laravel-paginex": "^2.0.3",
+        "vue-loader": "^17.0.1",
+        "vue-router": "^4.1.6",
+        "vue3-apexcharts": "^1.4.1",
+        "vue3-dropdown-navbar": "^0.1.4"
+    }
+}
